@@ -20,7 +20,7 @@
     "@metaplex-foundation/mpl-token-metadata": "2.12.0",
     "@orca-so/common-sdk": "^0.5.3",
     "@solana/spl-token": "^0.3.11",
-    "@solana/web3.js": "^1.88.0",
+    "@solana/web3.js": "^1.88.1",
     "@types/bn.js": "~5.1.5",
     "@types/mocha": "^10.0.6",
     "@types/node": "^20.10.8",
